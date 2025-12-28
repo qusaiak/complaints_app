@@ -1,0 +1,70 @@
+{
+  "language": "اللغة",
+  "@language":{
+    "description": "The current Language"
+  },
+  "helloWorld": "مرحبا عالم!",
+  "@helloWorld": {
+    "description": "A programmer greeting"
+  },
+  "hello": " مرحبا {username}",
+    "@hello": {
+    "description": "A welcome message",
+      "placeholders": {
+       "username": {
+         "type": "String"
+      }
+    }
+  },
+
+  "welcome": "أهلا",
+  "empty_field_error_message": "هذا الحقل مطلوب",
+  "invalid_mobile_number_error_message": "الرجاء إدخال رقم موبايل صحيح",
+  "invalid_mobile_number_error_message": "الرجاء إدخال رقم وطني صحيح",
+  "password": "كلمة المرور",
+  "forgot_password": "نسيت كلمة المرور ؟",
+  "short_password_error_message": "كلمة المرور يجب أن تكون 6 محارف على الأقل",
+  "password_with_regex_error_message": "كلمة المرور يجب أن تحتوي حرف واحد ورقم واحد على الأقل",
+  "password_confirmation_error_message": "تأكيد كلمة المرور لا يطابق كلمة المرور",
+  "no_results_found": "لم يتم العثور على نتائج",
+  "no_results_found_subtitle": "لم نتمكن من العثور على ما تبحث عنه",
+  "retry": "إعادة المحاولة",
+  "error_connection": "يرجى التحقق من الإتصال بالإنترنت",
+  "yes": "نعم",
+  "no": "لا",
+  "cancel": "إلغاء",
+  "later": "لاحقاً",
+  "ok": "تم",
+  "subscribe": "اشترك",
+  "skip": "تخطي",
+  "email":"البريد الإالكتروني",
+  "invalid_email_address_error_message": "الرجاء إدخال بريد إلكتروني صحيح",
+  "register": "إنشاء حساب",
+  "first_name": "الاسم الأول",
+  "last_name": "الاسم الأخير",
+  "did_not_receive_code": "لم يصلك الرمز ؟",
+  "resend_code": "إعادة إرسال الرمز",
+  "login": "تسجيل الدخول",
+  "already_a_user": "لديك حساب ؟",
+  "verify_account": "تأكيد الحساب",
+  "confirm_password": "تأكيد كلمة المرور",
+  "reset_password": "إعادة تعيين كلمة المرور",
+  "old_password": "كلمة المرور القديمة ",
+  "new_password": "كلمة المرور الجديدة",
+  "do_not_have_an_account": "ليس لديك حساب ؟",
+  "help_text_1": "ابقَ مسيطراً على صيدليتك مع أدوات ذكية لإدارة الأدوية والطلبات والمخزون.",
+  "help_text_2": "احصل على تحديثات فورية للمبيعات والأسعار لتنمية عملك بشكل أسرع.",
+  "help_text_3": "قم بأتمتة المهام اليومية لتتفرغ لما هو أهم — مرضاك.",
+  "btn_continue": "استمرار",
+  "home": "الرئيسية",
+  "orders": "الطلبات",
+  "sales": "المبيعات",
+  "stock": "المخزون",
+  "logging_in": "جاري تسجيل الدخول",
+  "app_title": "تطبيق الشكاوى",
+  "creating_account": "جاري إنشاء الحساب",
+  "card_id": "الرقم الوطني",
+  "birthday": "تاريخ الميلاد",
+  "successful_login_message": "تم تسجيل الدخول بنجاح",
+  "successful_registration_message": "تم إنشاء الحساب بنجاح"
+}

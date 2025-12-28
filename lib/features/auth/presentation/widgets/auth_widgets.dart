@@ -1,0 +1,34 @@
+import 'package:flutter/material.dart';
+import 'package:pinput/pinput.dart';
+import '../../../../config/theme/app_decoration.dart';
+import '../../../../core/utils/functions/validator.dart';
+
+class CustomPinPut extends StatelessWidget {
+  const CustomPinPut(this._pinCodeController, this._pinCodeFocusNode,
+      {super.key});
+
+  final TextEditingController _pinCodeController;
+
+  final FocusNode _pinCodeFocusNode;
+
+  @override
+  Widget build(BuildContext context) {
+    return Pinput(
+      onCompleted: (val) {
+        _pinCodeFocusNode.unfocus();
+      },
+      crossAxisAlignment: CrossAxisAlignment.center,
+      mainAxisAlignment: MainAxisAlignment.spaceAround,
+      length: 4,
+      validator: (value) => Validator.validateCode(value!, context),
+      focusNode: _pinCodeFocusNode,
+      showCursor: true,
+      pinputAutovalidateMode: PinputAutovalidateMode.onSubmit,
+      controller: _pinCodeController,
+      closeKeyboardWhenCompleted: true,
+      defaultPinTheme: AppDecoration.defaultPinTheme,
+      focusedPinTheme: AppDecoration.focusedPinTheme,
+      submittedPinTheme: AppDecoration.submittedPinTheme,
+    );
+  }
+}
